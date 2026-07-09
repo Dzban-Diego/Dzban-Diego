@@ -24,6 +24,4 @@ App to lern 3 languages at the sime time!
 Go loock at my repositories and check out my other projects.
 
 ## Contacts
-- mail: michal@klimczewski.pl
-- tt: [twitter](twitter.com/DzbanDiego)
-- [buy me a coffee](https://tipo.live/p/dzban-diego)
+- mail: michal.klimczwski@gmail.com
