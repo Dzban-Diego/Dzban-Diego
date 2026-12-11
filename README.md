@@ -7,12 +7,16 @@ W międzyczasie firma w której pracowałem zaczęła pracę nad zupełnie nowym
 
 Niestety mała firma upadła, jak również firma dla której robiłem aplikację. Pracowałem nad tymi projektami do sierpnia 2023. Na tym moja kariera zawodowa w programowaniu się zakończyła. Ale dalej programuję aplikacje dla siebie. Staram się też uczyć nowych rzeczy, nowych języków i nowych frameworków. 
 
+Obecnie prywatne projekty najczęściej programuje w next.js. Miałem również styczność z GO i podstawowym RUSTem.
+
 ## Podejście do AI
 Myślę że jest to bardzo ważny aspekt w obecnych czasach. Myślę że AI to cudowne narzędzie, które może przyspieszyć pracę. Gdy pracowałem zawodowo AI dopiero się rozwijało, bardzo szybko zacząłem wykorzystywać Github Copilot do autouzupełniania. Obecnie wykorzystuję darmową wersję Github Copilot, jak również Claude. Przyspiesza to przeszukiwanie dokumentacji i pisanie prostych funkcji. 
 Jednak nie wykorzystuję agentów. Głównie dlatego że programowanie sprawia mi radość i przyjemność. Rozwiązywanie problemów to coś co mnie zachęciło do programowania. Dodatkowo lubię rozumieć każdy zakamarek kodu i dobrze wiedzieć dlaczego jest tak a nie inaczej. 
 Oczywiście rozumiem że agent może bardzo przyspieszyć pracę i w pracy zarobkowej korzystanie z agentów jest nieuniknione.
 
 ## Kilka moich projektów
+- [Subtitler](https://github.com/Dzban-Diego/SubtitlerV2) - Aplikacja w GO/HTMX umożliwiająca pobieranie napisów do filmów z serwisu jw.org. Pierwsza wersja była napisana w next.
+- [Alt-reader](https://github.com/Dzban-Diego/alt-reader) - Aplikacja pobierająca podpisy alt z ilustracji i wyświetla w przystępny sposób.
 - [ZarazBędę](https://github.com/dzban-diego/zdurnieli) - Prosta aplikacja pobierająca rozkład jazdy w szczecinie. Pozwala dodać przystanki do ulubionych i mieć zawsze pod ręką za ile minut odjedzie twój autobus.
 - [CodeGame](https://github.com/dzban-diego/codenames_2.0) - Gra planszowa napisana na potrzeby grania przez zooma podczas pandemi
 - [flashcards](https://github.com/dzban-diego/fiszki) - Proste fiszki pozwalające uczyć się 3 języków.
