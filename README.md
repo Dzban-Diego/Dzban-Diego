@@ -12,7 +12,7 @@ Myślę że jest to bardzo ważny aspekt w obecnych czasach. Myślę że AI to c
 Jednak nie wykorzystuję agentów. Głównie dlatego że programowanie sprawia mi radość i przyjemność. Rozwiązywanie problemów to coś co mnie zachęciło do programowania. Dodatkowo lubię rozumieć każdy zakamarek kodu i dobrze wiedzieć dlaczego jest tak a nie inaczej. 
 Oczywiście rozumiem że agent może bardzo przyspieszyć pracę i w pracy zarobkowej korzystanie z agentów jest nieuniknione.
 
-## Some of my project
+## Kilka moich projektów
 - [ZarazBędę](https://github.com/dzban-diego/zdurnieli) - Prosta aplikacja pobierająca rozkład jazdy w szczecinie. Pozwala dodać przystanki do ulubionych i mieć zawsze pod ręką za ile minut odjedzie twój autobus.
 - [CodeGame](https://github.com/dzban-diego/codenames_2.0) - Gra planszowa napisana na potrzeby grania przez zooma podczas pandemi
 - [flashcards](https://github.com/dzban-diego/fiszki) - Proste fiszki pozwalające uczyć się 3 języków.
@@ -22,6 +22,7 @@ Oczywiście rozumiem że agent może bardzo przyspieszyć pracę i w pracy zarob
 - I use Arch btw - z AwesomeWM
 - Klawiatura: [Splitkb Kyria rev2](https://splitkb.com/collections/keyboard-kits/products/kyria-rev2-pcb-kit) z customowym [layautem](https://github.com/Dzban-Diego/qmk_kyria)
 - IDE: nvim [config](https://github.com/Dzban-Diego/nvim)
+- :wq
 - Myszka: Nie znam, nie używam
 
 ## Kontakt
